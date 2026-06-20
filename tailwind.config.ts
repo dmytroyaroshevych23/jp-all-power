@@ -1,0 +1,120 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: "#0057D9",
+          50: "#EEF4FF",
+          100: "#E0ECFF",
+          200: "#B3CCFF",
+          300: "#80AAFF",
+          400: "#4D87FF",
+          500: "#0057D9",
+          600: "#0044AD",
+          700: "#003482",
+          800: "#002358",
+          900: "#00112E",
+        },
+        energy: {
+          DEFAULT: "#00A857",
+          50: "#E8FFF2",
+          100: "#B3FFD6",
+          200: "#80FFBA",
+          300: "#4DFF9E",
+          400: "#1AFF82",
+          500: "#00A857",
+          600: "#008746",
+          700: "#006635",
+          800: "#004523",
+          900: "#002312",
+        },
+        dark: "#0F172A",
+        bg: "#F4F6FA",
+        card: "#FFFFFF",
+        surface: "#F8FAFC",
+        success: "#00A857",
+        warning: "#F59E0B",
+        error: "#DC2626",
+        info: "#3B82F6",
+        text: {
+          primary: "#0F172A",
+          secondary: "#64748B",
+          disabled: "#94A3B8",
+          inverse: "#F8FAFC",
+        },
+        battery: {
+          good: "#00A857",
+          warn: "#F59E0B",
+          bad: "#DC2626",
+        },
+      },
+      fontFamily: {
+        sans: ["Sarabun", "Inter", "sans-serif"],
+        thai: ["Sarabun", "sans-serif"],
+        en: ["Inter", "sans-serif"],
+      },
+      fontSize: {
+        h1: ["24px", { lineHeight: "1.4", fontWeight: "700" }],
+        h2: ["20px", { lineHeight: "1.4", fontWeight: "700" }],
+        h3: ["18px", { lineHeight: "1.4", fontWeight: "600" }],
+        h4: ["16px", { lineHeight: "1.4", fontWeight: "600" }],
+        body: ["16px", { lineHeight: "1.6" }],
+        "body-sm": ["14px", { lineHeight: "1.6" }],
+        caption: ["12px", { lineHeight: "1.4" }],
+        price: ["20px", { lineHeight: "1.2", fontWeight: "700" }],
+        badge: ["11px", { lineHeight: "1.2", fontWeight: "700" }],
+      },
+      spacing: {
+        xs: "4px",
+        sm: "8px",
+        md: "16px",
+        lg: "24px",
+        xl: "32px",
+        "2xl": "48px",
+        "3xl": "64px",
+        "nav": "76px",
+      },
+      borderRadius: {
+        sm: "8px",
+        md: "12px",
+        lg: "16px",
+        xl: "24px",
+        pill: "999px",
+      },
+      boxShadow: {
+        card: "0 2px 8px rgba(0,0,0,0.08)",
+        nav: "0 -2px 16px rgba(0,0,0,0.08)",
+        btn: "0 4px 12px rgba(0,102,255,0.3)",
+      },
+      animation: {
+        "fade-in": "fadeIn 0.3s ease-out",
+        "slide-up": "slideUp 0.3s ease-out",
+        "pulse-slow": "pulse 2s infinite",
+        shimmer: "shimmer 1.5s infinite",
+      },
+      keyframes: {
+        fadeIn: {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        slideUp: {
+          "0%": { transform: "translateY(16px)", opacity: "0" },
+          "100%": { transform: "translateY(0)", opacity: "1" },
+        },
+        shimmer: {
+          "0%": { backgroundPosition: "-200% 0" },
+          "100%": { backgroundPosition: "200% 0" },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
+export default config;
